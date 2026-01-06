@@ -1,0 +1,9 @@
+node_modules/
+dist/
+reports/
+target/
+.serenity/
+.serenity-bdd/
+.vscode/
+.env
+*.log
